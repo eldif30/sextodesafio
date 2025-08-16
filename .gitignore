@@ -1,0 +1,15 @@
+# Node / Vite
+node_modules
+dist
+build
+.cache
+.vite
+*.log
+# Env
+.env
+.env.*
+!.env.example
+# Mac / editor
+.DS_Store
+.idea
+.vscode
